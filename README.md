@@ -1,0 +1,2 @@
+# eHash
+Coin
